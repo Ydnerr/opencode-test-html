@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>opencode-test-html</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="page">
+        <section class="card">
+            <h1 class="card__title">Sukses</h1>
+            <img class="card__img" src="gambar1.jpg" alt="Gambar">
+            <p class="card__tagline">HTML + CSS yang di-push lewat OpenCode GitHub MCP</p>
+            <p class="card__repo">Repo: <a href="https://github.com/Ydnerr/opencode-test-html">Ydnerr/opencode-test-html</a></p>
+
+            <a class="btn" href="https://github.com/Ydnerr/opencode-test-html" target="_blank" rel="noopener">
+                LINK REPO
+            </a>
+        </section>
+    </main>
+
+    <script>
+        const btn = document.querySelector(".btn");
+        btn.addEventListener("click", function (e) {
+            const rect = this.getBoundingClientRect();
+            const size = Math.max(rect.width, rect.height);
+            const x = e.clientX - rect.left - size / 2;
+            const y = e.clientY - rect.top - size / 2;
+            const dot = document.createElement("span");
+            dot.className = "btn__ripple";
+            dot.style.width = dot.style.height = size + "px";
+            dot.style.left = x + "px";
+            dot.style.top = y + "px";
+            this.appendChild(dot);
+            setTimeout(() => dot.remove(), 600);
+        });
+    </script>
+</body>
+</html>
