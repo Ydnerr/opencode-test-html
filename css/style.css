@@ -17,7 +17,7 @@ body {
     color: var(--ink);
     line-height: 1.6;
     min-height: 100vh;
-    padding: 64px 20px 120px;
+    padding: 20px;
     display: grid;
     place-items: start;
 }
@@ -32,7 +32,7 @@ body {
     background: #fff;
     border: 1px solid var(--line);
     border-radius: var(--radius);
-    padding: 40px 36px;
+    padding: 20px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 
